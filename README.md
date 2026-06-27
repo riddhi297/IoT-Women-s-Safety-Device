@@ -28,6 +28,9 @@ The paper describes the complete system design, implementation, testing methodol
 The project integrates an **ESP8266 Wi-Fi module** with a **NEO-6M GPS receiver** to transmit the user's real-time location during emergency situations. An emergency switch simultaneously activates the self-defense module and sends location data to a web-based dashboard for live monitoring.
 
 ---
+<img width="466" height="360" alt="Screenshot 2026-06-27 143604" src="https://github.com/user-attachments/assets/cc8418a4-c9c1-4c50-8d44-74c3f8ea61fb" />
+<img width="405" height="281" alt="Screenshot 2026-06-27 143720" src="https://github.com/user-attachments/assets/f3d5b01e-76e2-455b-9583-cbb8d56fc157" />
+
 
 ## 🔧 Hardware Used
 
